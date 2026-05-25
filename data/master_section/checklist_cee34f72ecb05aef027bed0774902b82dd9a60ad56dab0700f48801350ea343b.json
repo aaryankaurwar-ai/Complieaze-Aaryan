@@ -1,0 +1,44 @@
+{
+    "circular_number": "welcome new",
+    "norm_number": "welcomenew",
+    "table_circular_number": "welcome new",
+    "auditor_checklist": [
+        {
+            "checklist": [
+                {
+                    "short_title": "Verify Document Approval",
+                    "action_item": "Verify that the document has been approved by the designated authority, specifically checking the 'Owner Function Approval' section for the presence of a signature or approval mark from the CC Head, Benny Samuel."
+                },
+                {
+                    "short_title": "Check Confidentiality Measures",
+                    "action_item": "Ensure that the document is handled in accordance with the confidentiality clause by verifying that it is stored securely and only accessible to authorized personnel within ABHI."
+                },
+                {
+                    "short_title": "Review Introduction for Accuracy",
+                    "action_item": "Review the 'Introduction' section to ensure it accurately reflects the purpose and importance of the welcome call process in promoting healthy and stress-free lives for customers."
+                },
+                {
+                    "short_title": "Verify Objective and Scope",
+                    "action_item": "Verify that the 'Objective and Scope' section clearly outlines the purpose of the document and ensures that tasks are performed efficiently, effectively, and consistently."
+                },
+                {
+                    "short_title": "Evaluate Process Description",
+                    "action_item": "Evaluate the 'Process Description' section to ensure it provides a detailed and standardized description of the procedures and steps necessary for the welcome call process."
+                },
+                {
+                    "short_title": "Assess BOT Flow",
+                    "action_item": "Assess the 'BOT Flow' section to ensure it accurately represents the process flow for welcome calls initiated via Welcome BOT and CSE."
+                },
+                {
+                    "short_title": "Check for Compliance with Confidentiality Clause",
+                    "action_item": "Verify that all recipients of this document have taken appropriate measures to safeguard the confidentiality of the information provided."
+                },
+                {
+                    "short_title": "Verify Training and Compliance",
+                    "action_item": "Ensure that the document serves as a tool for training and compliance by verifying that personnel are aware of and follow the procedures outlined."
+                }
+            ],
+            "chapter_name": "welcome new"
+        }
+    ]
+}

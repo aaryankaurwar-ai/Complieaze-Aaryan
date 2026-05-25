@@ -1,0 +1,433 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/0.1.2-preview/CreateUIDefinition.MultiVm.json#",
+  "handler": "Microsoft.Azure.CreateUIDef",
+  "version": "0.1.2-preview",
+  "parameters": {
+        "basics": [{}],
+        "steps": [
+
+            {
+                "name": "azureServiceConfiguration",
+                "label": "Azure Service Configuration",
+                "elements": [
+                    {
+                        "name": "vmSection",
+                        "type": "Microsoft.Common.Section",
+                        "label": "Customize your VM",
+                        "elements": [
+                            {
+                                "name": "vmSize",
+                                "type": "Microsoft.Compute.SizeSelector",
+                                "label": "VM Size",
+                                "recommendedSizes": [
+                                    "Standard_D8ds_v4"
+                                ],
+                                "osPlatform": "Linux",
+                                "count": 2,
+                                "visible": true,
+                                "toolTip": "Select the size of your VM."
+                            },
+                            {
+                                "name": "vmRegion",
+                                "type": "Microsoft.Common.DropDown",
+                                "label": "VM Deployment Region",
+                                "defaultValue": "East US",
+                                "toolTip": "Select the region for deploying your VM. Only East US and East US 2 are supported. Along with other services, they will be created in the same region.",
+                                "constraints": {
+                                    "allowedValues": [
+                                        { "label": "East US", "value": "eastus" },
+                                        { "label": "East US 2", "value": "eastus2" }
+                                    ],
+                                    "required": true
+                                },
+                                "visible": true
+                            }                             
+                        ],
+                        "visible": true
+                    },
+                    {
+                        "name": "azureaiSection",
+                        "type": "Microsoft.Common.Section",
+                        "label": "Azure AI Search Service Configuration",
+                        "elements": [
+                            {
+                                "name": "azureaiSku",
+                                "type": "Microsoft.Common.DropDown",
+                                "label": "SKU",
+                                "defaultValue": "basic",
+                                "constraints": {
+                                    "allowedValues": [
+                                        { "label": "basic", "value": "basic" },
+                                        { "label": "standard", "value": "standard" },
+                                        { "label": "standard2", "value": "standard2" }
+                                    ],
+                                    "required": true
+                                },
+                                "visible": true,
+                                "toolTip": "Select the SKU for your Azure AI service."
+                            }
+                        ]
+                    }, 
+                    {
+                        "name": "docIntelligenceSection",
+                        "type": "Microsoft.Common.Section",
+                        "label": "Document Intelligence Service Configuration",
+                        "elements": [
+                            {
+                                "name": "docIntelligencePricingTier",
+                                "type": "Microsoft.Common.DropDown",
+                                "label": "Pricing Tier",
+                                "defaultValue": "S0 (Standard)",
+                                "constraints": {
+                                    "allowedValues": [
+                                        { "label": "S0 (Standard)", "value": "S0" },
+                                        { "label": "F0 (Free)", "value": "F0" }
+                                    ],
+                                    "required": true
+                                },
+                                "visible": true,
+                                "toolTip": "Select the pricing tier for your Document Intelligence service."
+                            }
+                        ]
+                    }
+                    
+                ]
+            },
+
+            
+            {
+                "name": "llmProvision",
+                "label": "LLM Services Configuration",
+                "elements": [
+
+                    {
+                        "name": "checklistCreationSection",
+                        "type": "Microsoft.Common.Section",
+                        "label": "Checklist Creation Model Configuration",
+                        "elements": [
+                            {
+                                "name": "checklistCreationModelName",
+                                "type": "Microsoft.Common.DropDown",
+                                "label": "Checklist Creation Model Name",
+                                "defaultValue": "Phi-4-multimodal-instruct",
+                                "constraints": {
+                                    "allowedValues": [
+                                        { "label": "Phi-4", "value": "Phi-4" },
+                                        { "label": "Phi-4-multimodal-instruct", "value": "Phi-4-multimodal-instruct" },
+                                        { "label": "DeepSeek-V3-0324", "value": "DeepSeek-V3-0324" }
+                                    ],
+                                    "required": true
+                                },
+                                "visible": true,
+                                "toolTip": "Select the model to use for the checklist creation service."
+                            }
+                            
+                        ]
+                    },
+                    
+                    {
+                        "name": "referenceChangesSection",
+                        "type": "Microsoft.Common.Section",
+                        "label": "Reference/Changes Model Configuration",
+                        "elements": [
+                            {
+                                "name": "referenceChangesModelName",
+                                "type": "Microsoft.Common.DropDown",
+                                "label": "Reference/Changes Model Name",
+                                "defaultValue": "Phi-4-multimodal-instruct",
+                                "constraints": {
+                                    "allowedValues": [
+                                        { "label": "Phi-4", "value": "Phi-4" },
+                                        { "label": "Phi-4-multimodal-instruct", "value": "Phi-4-multimodal-instruct" },
+                                        { "label": "DeepSeek-V3-0324", "value": "DeepSeek-V3-0324" }
+                                    ],
+                                    "required": true
+                                },
+                                "visible": true,
+                                "toolTip": "Select the model to use for the reference or changes identification service."
+                            }
+                        ]
+                    }, 
+
+                    {
+                        "name": "compareDocumentSection",
+                        "type": "Microsoft.Common.Section",
+                        "label": "Compare Document Model Configuration",
+                        "elements": [
+                            {
+                                "name": "compareDocumentModelName",
+                                "type": "Microsoft.Common.DropDown",
+                                "label": "Compare Document Model Name",
+                                "defaultValue": "Phi-4-multimodal-instruct",
+                                "constraints": {
+                                    "allowedValues": [
+                                        { "label": "Phi-4", "value": "Phi-4" },
+                                        { "label": "Phi-4-multimodal-instruct", "value": "Phi-4-multimodal-instruct" },
+                                        { "label": "DeepSeek-V3-0324", "value": "DeepSeek-V3-0324" }
+                                    ],
+                                    "required": true
+                                },
+                                "visible": true,
+                                "toolTip": "Select the model to use for the compare document service."
+                            }              
+                        ]
+                    },
+
+                    {
+                        "name": "questionAnsweringSection",
+                        "type": "Microsoft.Common.Section",
+                        "label": "Question Answering Model Configuration",
+                        "elements": [
+                            {
+                                "name": "questionAnsweringModelName",
+                                "type": "Microsoft.Common.DropDown",
+                                "label": "Question Answering Model Name",
+                                "defaultValue": "Phi-4-multimodal-instruct",
+                                "constraints": {
+                                    "allowedValues": [
+                                        { "label": "Phi-4", "value": "Phi-4" },
+                                        { "label": "Phi-4-multimodal-instruct", "value": "Phi-4-multimodal-instruct" },
+                                        { "label": "DeepSeek-V3-0324", "value": "DeepSeek-V3-0324" }
+                                    ],
+                                    "required": true
+                                },
+                                "visible": true,
+                                "toolTip": "Select the model to use for question answering."
+                            }                       
+                        ]
+                    }
+
+                ]
+            },
+
+
+            {
+                "name": "regulatorConfiguration",
+                "label": "Regulator Configuration",
+                "elements": [
+                    {
+                        "name": "enableRBI",
+                        "type": "Microsoft.Common.DropDown",
+                        "label": "Enable RBI regulator",
+                        "defaultValue": "Yes",
+                        "constraints": {
+                            "allowedValues": [
+                                { "label": "Yes", "value": "Yes" },
+                                { "label": "No", "value": "No" }
+                            ]
+                        },
+                        "toolTip": "Enable RBI regulator"
+                    },
+                    {
+                        "name": "enableSEBI",
+                        "type": "Microsoft.Common.DropDown",
+                        "label": "Enable SEBI regulator",
+                        "defaultValue": "Yes",
+                        "constraints": {
+                            "allowedValues": [
+                                { "label": "Yes", "value": "Yes" },
+                                { "label": "No", "value": "No" }
+                            ]
+                        },
+                        "toolTip": "Enable SEBI regulator"
+                    },
+                    {
+                        "name": "enableNPCI",
+                        "type": "Microsoft.Common.DropDown",
+                        "label": "Enable NPCI regulator",
+                        "defaultValue": "Yes",
+                        "constraints": {
+                            "allowedValues": [
+                                { "label": "Yes", "value": "Yes" },
+                                { "label": "No", "value": "No" }
+                            ]
+                        },
+                        "toolTip": "Enable NPCI regulator"
+                    },
+                    {
+                        "name": "enableIRDAI",
+                        "type": "Microsoft.Common.DropDown",
+                        "label": "Enable IRDAI regulator",
+                        "defaultValue": "Yes",
+                        "constraints": {
+                            "allowedValues": [
+                                { "label": "Yes", "value": "Yes" },
+                                { "label": "No", "value": "No" }
+                            ]
+                        },
+                        "toolTip": "Enable IRDAI regulator"
+                    },
+                    {
+                        "name": "enableFSDC",
+                        "type": "Microsoft.Common.DropDown",
+                        "label": "Enable FSDC regulator",
+                        "defaultValue": "Yes",
+                        "constraints": {
+                            "allowedValues": [
+                                { "label": "Yes", "value": "Yes" },
+                                { "label": "No", "value": "No" }
+                            ]
+                        },
+                        "toolTip": "Enable FSDC regulator"
+                    },
+                    {
+                        "name": "enableMORTH",
+                        "type": "Microsoft.Common.DropDown",
+                        "label": "Enable MORTH regulator",
+                        "defaultValue": "Yes",
+                        "constraints": {
+                            "allowedValues": [
+                                { "label": "Yes", "value": "Yes" },
+                                { "label": "No", "value": "No" }
+                            ]
+                        },
+                        "toolTip": "Enable MORTH regulator"
+                    },
+                    {
+                        "name": "enableNFRA",
+                        "type": "Microsoft.Common.DropDown",
+                        "label": "Enable NFRA regulator",
+                        "defaultValue": "Yes",
+                        "constraints": {
+                            "allowedValues": [
+                                { "label": "Yes", "value": "Yes" },
+                                { "label": "No", "value": "No" }
+                            ]
+                        },
+                        "toolTip": "Enable NFRA regulator"
+                    }
+                ]
+            },
+            
+
+            {
+                "name": "app_registration_credentials",
+                "label": "App Registrations",
+                "elements": [
+                    {
+                        "name": "clientId",
+                        "type": "Microsoft.Common.TextBox",
+                        "label": "Client ID",
+                        "placeholder": "Enter your Client ID",
+                        "defaultValue": "",
+                        "toolTip": "Enter the Client ID (Application ID) of your registered Azure AD App. This will be used by the Managed Application to authenticate. You can find it in the Azure Portal under 'Microsoft Entra ID' → 'App registrations' → Select your app → 'Application (client) ID'.",
+                        "visible": true,
+                        "constraints": {
+                            "required": true,
+                            "regex": "^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$",
+                            "validationMessage": "Client ID must be a valid GUID."
+                        }
+                    },
+                    {
+                        "name": "secretKey",
+                        "type": "Microsoft.Common.TextBox",
+                        "label": "Secret Key",
+                        "placeholder": "Enter your Secret Key",
+                        "defaultValue": "",
+                        "toolTip": "Enter the Client Secret value from your Azure AD App registration. You can find it in the Azure Portal under 'Microsoft Entra ID' → 'App registrations' → Select your app → 'Certificates & secrets' → Copy the 'Value' of your client secret.",
+                        "constraints": {
+                            "required": true,
+                            "regex": "^.{8,}$",
+                            "validationMessage": "Secret Key must be at least 8 characters."
+                        },
+                        "visible": true
+                    },
+                    {
+                        "name": "emailId",
+                        "type": "Microsoft.Common.TextBox",
+                        "label": "Email ID",
+                        "placeholder": "Enter your Email ID",
+                        "defaultValue": "",
+                        "toolTip": "Enter the email address (e.g., 'user@example.com'). Using this email ID you will be able to acces your Managed Application",
+                        "visible": true,
+                        "constraints": {
+                            "required": true,
+                            "regex": "^.{8,}$",
+                            "validationMessage": "Email ID must be in valid email format."
+                        }
+                    },
+                    {
+                    "name": "redirectUri",
+                    "type": "Microsoft.Common.TextBlock",
+                    "label": "Redirect URI",
+                    "options": {
+                        "text": "[concat('https://complieaze-', replace(replace(replace(replace(replace(utcNow(), ':', ''), '.', ''), 'T', ''), 'Z', ''), '-', ''), '.', steps('azureServiceConfiguration').vmSection.vmRegion, '.cloudapp.azure.com/microsoft/authorize')]"
+                    },
+                    "toolTip": "Auto-generated Redirect URI with DNS-safe hostname (no dashes in date) including timestamp and VM region.",
+                    "visible": true
+                    },
+                    {
+                    "name": "redirectUriInstructions",
+                    "type": "Microsoft.Common.Section",
+                    "label": "IMPORTANT- Redirect URI Configuration Instructions",
+                    "elements": [
+                        {
+                        "name": "redirectUriInstructionsText",
+                        "type": "Microsoft.Common.TextBlock",
+                        "options": {
+                            "text": "<b>Steps to Register Application and Configure Redirect URI:</b><ol><li>Go to <b>Microsoft Entra ID</b> in the Azure Portal.</li><li>Navigate to <a href='https://portal.azure.com/#view/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/~/RegisteredApps' target='_blank'><b>App registrations</b></a>.</li><li>Click <b>New registration</b>.</li><li>Enter the <b>Name</b> for your application.</li><li>Select the appropriate <b>Supported account types</b>.</li><li>Click <b>Register</b> to complete app registration.</li><br/><b>Now configure the Redirect URI:</b><li>Select the registered application from the list.</li><li>Go to <b>Authentication → Add a platform</b>.</li><li>Select <b>Web</b> as the platform.</li><li>Add the Redirect URI in the required format.</li><li>Click <b>Save</b>.</li></ol>"
+                        }
+                        }
+                    ],
+                    "visible": true
+                    }
+
+                ]
+            }
+        ],
+
+        "outputs": {
+            "vmSize": "[steps('azureServiceConfiguration').vmSection.vmSize]",
+            "vmRegion": "[steps('azureServiceConfiguration').vmSection.vmRegion]",
+
+            "openaiRegion": "[steps('azureServiceConfiguration').vmSection.vmRegion]",
+
+            "azureaiRegion": "[steps('azureServiceConfiguration').vmSection.vmRegion]",
+            "azureaiSku": "[steps('azureServiceConfiguration').azureaiSection.azureaiSku]",
+
+            "docIntelligenceRegion": "[steps('azureServiceConfiguration').vmSection.vmRegion]",
+            "docIntelligencePricingTier": "[steps('azureServiceConfiguration').docIntelligenceSection.docIntelligencePricingTier]",
+
+            "postgresRegion": "[steps('azureServiceConfiguration').vmSection.vmRegion]",
+
+
+            "checklistCreationModelName": "[steps('llmProvision').checklistCreationSection.checklistCreationModelName]",
+            "checklistCreationServiceRegion": "[steps('azureServiceConfiguration').vmSection.vmRegion]",
+
+            "referenceChangesModelName": "[steps('llmProvision').referenceChangesSection.referenceChangesModelName]",
+            "referenceChangesServiceRegion": "[steps('azureServiceConfiguration').vmSection.vmRegion]",
+
+            "compareDocumentModelName": "[steps('llmProvision').compareDocumentSection.compareDocumentModelName]",
+            "compareDocumentServiceRegion": "[steps('azureServiceConfiguration').vmSection.vmRegion]",
+
+            "questionAnsweringModelName": "[steps('llmProvision').questionAnsweringSection.questionAnsweringModelName]",
+            "questionAnsweringServiceRegion": "[steps('azureServiceConfiguration').vmSection.vmRegion]",
+
+
+            "enableRBI": "[steps('regulatorConfiguration').enableRBI]",
+            "enableSEBI": "[steps('regulatorConfiguration').enableSEBI]",
+            "enableNPCI": "[steps('regulatorConfiguration').enableNPCI]",
+            "enableIRDAI": "[steps('regulatorConfiguration').enableIRDAI]",
+            "enableFSDC": "[steps('regulatorConfiguration').enableFSDC]",
+            "enableMORTH": "[steps('regulatorConfiguration').enableMORTH]",
+            "enableNFRA": "[steps('regulatorConfiguration').enableNFRA]",
+
+
+
+            "subscriptionId": "[subscription().subscriptionId]",
+            "tenantId": "[subscription().tenantId]",
+            "clientId": "[steps('app_registration_credentials').clientId]",
+            "secretKey": "[steps('app_registration_credentials').secretKey]",
+            "emailId": "[steps('app_registration_credentials').emailId]",
+            "redirectUri": "[steps('app_registration_credentials').redirectUri]",
+            "dnsName": "[substring(steps('app_registration_credentials').redirectUri, 8, sub(indexOf(steps('app_registration_credentials').redirectUri, '.'), 8))]",
+
+
+            "location": "[location()]",
+            "resourceGroup": "[resourceGroup().name]"
+        },
+        "protectedSettings": {
+            "secretKey": "[steps('app_registration_credentials').secretKey]"
+        }
+    }
+}

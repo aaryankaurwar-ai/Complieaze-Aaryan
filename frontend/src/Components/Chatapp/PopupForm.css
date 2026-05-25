@@ -1,0 +1,498 @@
+
+.upload-popup-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.upload-popup-modal-content {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 90%;
+  position: relative;
+}
+
+.upload-popup-form-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  font-weight: 400;
+  padding-bottom: 8px;
+}
+
+.upload-popup-hr{
+  padding: 0px;
+  margin: 0px 0px 15px 0px;
+}
+
+.upload-popup-form-group {
+  display: flex;
+  /* align-items: center; */
+  margin-bottom: 15px;
+  width: 100%;
+}
+.subject-label {
+  display: flex;
+  align-items: center;
+}
+.selected-files{
+  display: flex;
+  flex-direction: column;
+}
+.date{
+  display: block;
+  font-family: Manrope !important;
+  margin-bottom: 5px;
+  width: 108px;  
+}
+.upload-file{
+  display: block;
+  font-family: Manrope !important;
+  margin-bottom: 5px;
+  width: 17px;
+}
+.upload-popup-form-group label {
+  width: 40%;
+  margin-right: 10px; 
+  color: black;
+  font-size: 15px;
+}
+
+.input-field {
+  flex: 2; 
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+
+.upload-popup-close-icon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+  font-size: 20px;
+  color: #333; 
+}
+
+.upload-popup-info-icon {
+  font-size: 12px;              
+  line-height: 1;               
+  vertical-align: middle; 
+  margin-left: 4px; 
+  color: #555;
+  cursor: pointer;
+}
+
+.select-columns-container .dropdown-options {
+  bottom: 100%;  
+  top: auto;    
+}
+
+.input-field {
+  position: relative;
+}
+
+select.input-field {
+  position: relative;
+  z-index: 1;
+}
+.header-row-container {
+  display: flex;
+  align-items: center;  
+  gap: 10px; 
+  width: 58%;
+}
+
+.popupform-small-loader {
+  width: 20px;  
+  height: 20px; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.popupform-loader-circle {
+  width: 16px; 
+  height: 16px;
+  border: 2px solid #ccc;
+  border-top: 2px solid #3f9ba1; 
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.header-row-tooltip{
+  position: absolute;
+  background-color: #333;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  top: 55%;
+  /* left: 10%; */
+  white-space: nowrap;
+  z-index: 1000;
+}
+.sheetName-tooltip{
+  position: absolute;
+  background-color: #333;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  top: 70%;
+  /* left: 10%; */
+  white-space: nowrap;
+  z-index: 1000;
+}
+.columnName-tooltip{
+  position: absolute;
+  background-color: #333;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  top: 80%;
+  /* left: 10%; */
+  white-space: nowrap;
+  z-index: 1000;
+}
+.selected-file-text {
+  max-width: 260px;
+  overflow: hidden; 
+  white-space: nowrap; 
+  text-overflow: ellipsis; 
+  display: inline-block; 
+  cursor: pointer;
+}
+
+.tooltip-file {
+  display: none; 
+  position: absolute; 
+  background-color: #333; 
+  color: #fff; 
+  padding: 5px; 
+  border-radius: 4px; 
+  z-index: 1000; 
+}
+
+.selected-file-text:hover .tooltip-file {
+  display: block; 
+}
+
+.input-error {
+border-color: red;
+}
+
+.error-text {
+color: red;
+font-size: 12px;
+margin-top: 5px;
+}
+.required-asterisk {
+color: red; 
+margin-left: 4px;
+}
+
+
+
+.upload-type-tooltip {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 5px;
+  z-index: 1000;
+  background-color: #333;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 4px;
+  white-space: nowrap;
+  font-size: 12px;
+}
+
+.upload-file-tooltip {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 5px;
+  z-index: 1000;
+  background-color: #333;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 4px;
+  white-space: nowrap;
+  font-size: 12px;
+}
+
+.upload-subject-tooltip {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 5px;
+  z-index: 1000;
+  background-color: #333;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 4px;
+  white-space: nowrap;
+  font-size: 12px;
+}
+
+
+.upload-regulator-tooltip {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 5px;
+  z-index: 1000;
+  background-color: #333;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 4px;
+  white-space: nowrap;
+  font-size: 12px;
+}
+
+
+.upload-subject-tooltip {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 5px;
+  z-index: 1000;
+  background-color: #333;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 4px;
+  white-space: nowrap;
+  font-size: 12px;
+}
+
+
+
+.upload-sheetname-tooltip {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 5px;
+  z-index: 1000;
+  background-color: #333;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 4px;
+  white-space: nowrap;
+  font-size: 12px;
+}
+
+.upload-header-row-tooltip {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 5px;
+  z-index: 1000;
+  background-color: #333;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 4px;
+  white-space: nowrap;
+  font-size: 12px;
+}
+
+
+
+.upload-columnname-tooltip {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 5px;
+  z-index: 1000;
+  background-color: #333;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 4px;
+  white-space: nowrap;
+  font-size: 12px;
+}
+
+
+
+
+
+
+/* Container for each uploaded file row */
+.upload-popup-uploaded-file-item {
+  padding: 6px 8px;
+  background-color: #f0f0f0;
+  border-radius: 3px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  cursor: default;
+}
+
+/* File name text */
+.uploaded-file-name {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 13px;
+  color: #333;
+}
+
+/* Remove (X) icon */
+.uploaded-file-remove {
+  cursor: pointer;
+  color: #d9534f;
+  flex-shrink: 0;
+  font-size: 16px;
+}
+
+
+
+
+
+
+
+
+.upload-popup-date-label{
+  position: relative;
+  display: inline-block;
+}
+/* Makes DatePicker behave like other inputs */
+.datepicker-wrapper {
+  flex: 2;
+  width: 100%;
+}
+
+/* Force react-datepicker internal wrappers to full width */
+.datepicker-wrapper .react-datepicker-wrapper,
+.datepicker-wrapper .react-datepicker__input-container {
+  width: 100%;
+}
+
+.datepicker-wrapper input {
+  width: 100%;
+}
+
+/* Wrapper to position icon */
+.datepicker-wrapper.with-icon {
+  position: relative;
+  width: 100%;
+  flex: 2;
+}
+
+/* Add right padding so text doesn't overlap icon */
+.datepicker-input {
+  padding-right: 36px;
+}
+
+/* Calendar icon inside input */
+.datepicker-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #666;
+  font-size: 16px;
+  pointer-events: none; /* allows clicking input */
+}
+
+
+
+
+.upload-popup-checkbox-group {
+  display: flex;
+  gap: 20px;
+}
+
+.upload-popup-checkbox-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1;
+}
+
+.upload-popup-checkbox-item input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+   margin: 0; 
+  flex-shrink: 0;
+}
+
+
+
+
+
+.custom-file-upload {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 10px;
+  /* width: 54%; */
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  cursor: pointer;
+  background-color: #fff;
+}
+
+.custom-file-upload.input-error {
+  border-color: red;
+}
+
+
+
+
+.upload-popup-submit-cancel-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px; 
+  margin-top: 15px;
+  width: 100%;
+  flex-direction: row-reverse;
+}
+
+.upload-popup-cancel-button {
+  width: 115px;
+  padding: 10px;
+  background-color: #ccc;
+  color: #333;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.upload-popup-submit-button {
+  width: 140px;
+  padding: 10px;
+  background-color: #3f9ba1;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.upload-popup-submit-button:hover {
+  background-color: #1198a1;
+}

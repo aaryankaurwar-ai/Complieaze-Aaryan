@@ -1,0 +1,86 @@
+name: bot1
+channels:
+  - pytorch
+#  - nvidia 
+  - conda-forge
+  - defaults
+dependencies:
+  - nomkl
+  - openblas
+  - nodejs
+  - postgresql
+  - python=3.11.5
+  - pip
+  - numpy      
+  - accelerate
+  - faiss-cpu
+  # - huggingface-hub
+  - langchain
+  - openai
+  - sentence-transformers
+  # - torch
+  - pytorch::pytorch
+  - transformers
+  # - bitsandbytes
+  - Flask
+  - gunicorn
+  - Authlib
+  # - PyMuPDF
+  - rich
+  - pandas
+  # - vllm
+  # - text_generation
+  - Flask-Session
+  - mkdocs
+  # - neo4j
+  - tabulate
+  - boto3
+  - pdfplumber
+  #- psycopg2
+  - dynaconf
+  - ruff
+  - pip:
+    - openpyxl
+    - cchardet
+    - bitsandbytes
+    - huggingface-hub
+    - neo4j
+    - PyMuPDF
+    - text_generation
+    # - vllm
+    - tiktoken
+    - faiss
+    - opensearch-py
+    - dynaconf
+    - tiktoken
+    - neo4j
+    - psycopg2-binary 
+    - opensearch-py
+    - azure-identity==1.12.0
+    - langchain==0.2.6
+    - langchain-community==0.2.6
+    - levenshtein
+    - azure-ai-documentintelligence
+    - azure-search-documents==11.4.0
+    - langchain-google-genai
+    - tabulate
+    - sqlmodel
+    - opensearch-py
+    - google-cloud-storage
+    - google-cloud-aiplatform 
+    - pypdf
+    - beautifulsoup4
+    - langgraph 
+    - langchain_groq
+    - flask_oauthlib
+    - Werkzeug==2.2.2
+    - toml
+    - pdf2image
+    - flask_swagger_ui
+    - dotenv
+    - langchain_huggingface==0.0.3
+    - flask_swagger_ui
+    - xlsxwriter
+
+
+prefix: /home/atharvainamdar/mambaforge/envs/bot

@@ -1,0 +1,157 @@
+{
+    "circular_number": "test1",
+    "norm_number": "test1",
+    "table_circular_number": "test1",
+    "auditor_checklist": [
+        {
+            "chapter_name": "test1",
+            "checklist": [
+                {
+                    "short_title": "Verify Application for Renewal of Registration Certificate",
+                    "text_span": "I, the undersigned, (Pt name of registered pharmacist) Shan Axun Hamnantu Romgix Registration number_ 15701date 1S-9-4 woud lke to apciy for foilowng online tcedure (pease tck acgroprate box) and remit necessary charges by enrolling in MSPC onine registraton portal. VRenewa of Reg stration Certifcate Piew Ppp To be signed, scanned and uploaded by concerned Registered Pharmacist",
+                    "action_item": "Check if the application for renewal of registration certificate is submitted with necessary charges and through the MSPC online registration portal.",
+                    "steps": [
+                        "Review the application for renewal of registration certificate to verify it is submitted through the MSPC online registration portal.",
+                        "Check if the necessary charges are remitted along with the application.",
+                        "Verify that the application includes all required documents, such as a duplicate copy of the registration certificate, letter of good standing for foreign countries (if applicable), and subsequent letter of good standing (if applicable).",
+                        "Check if the applicant has signed and scanned the application and uploaded it along with the required documents.",
+                        "Review the statement of acceptance and verify that the applicant has agreed to the terms and conditions.",
+                        "Verify that the applicant has provided their registration number, name, and other relevant details.",
+                        "Check if the applicant has declared that they are physically and mentally fit to practice pharmacy.",
+                        "Review the undertaking given by the applicant regarding voluntary payment of additional amounts if required.",
+                        "Verify that the applicant has agreed to inform MSPC of any changes to their residential or professional address.",
+                        "Check if the applicant has consented to receive recurring automated text messages and/or emails from MSPC."
+                    ]
+                },
+                {
+                    "short_title": "Confirm Payment of Renewal Fees",
+                    "text_span": "Regarding renenal of reg stration, in conformity wth MSPc Ruies 1969 (Ruie to S7(2). 1 am vountary payng o stration portal,",
+                    "action_item": "Verify that the renewal fees have been paid voluntarily through the MSPC online registration portal as per MSPC Rules 1969 (Rule 57(2)).",
+                    "steps": [
+                        "Review the MSPC online registration portal to verify that the renewal fees have been paid voluntarily.",
+                        "Check the registration application form to confirm that the applicant has selected the 'Renewal of Registration Certificate' option and remitted the necessary charges through the MSPC online registration portal.",
+                        "Verify that the applicant has signed and uploaded the application form, including the statement of acceptance, to confirm voluntary payment of renewal fees as per MSPC Rules 1969 (Rule 57(2)).",
+                        "Confirm that the applicant has uploaded a valid payment receipt or confirmation of payment on the MSPC online registration portal.",
+                        "Check that the payment details, including the amount paid and date of payment, match the requirements specified in MSPC Rules 1969 (Rule 57(2))."
+                    ]
+                },
+                {
+                    "short_title": "Check for Additional Qualification Details",
+                    "text_span": "Addtional Qualification (B Pharm M Pharm/Pharm D/Ph.D.) aga nst my registration Number",
+                    "action_item": "Verify if additional qualifications (B Pharm, M Pharm, Pharm D/Ph.D.) are provided against the registration number.",
+                    "steps": [
+                        "Review the registration application form to verify if the applicant has provided additional qualifications (B Pharm, M Pharm, Pharm D/Ph.D.)",
+                        "Check if the additional qualifications are mentioned against the registration number",
+                        "Verify the details of additional qualifications provided by cross-referencing with supporting documents, if available"
+                    ]
+                },
+                {
+                    "short_title": "Verify Statement of Acceptance",
+                    "text_span": "Further, I hereby undertake as follows: Statement of Acceptance. ... In future, if due to some reason this amount becomes inadequate to cover my renewal fees, I shall be glad to remit such additional amount as you may deem fit.",
+                    "action_item": "Check if the applicant has provided a statement of acceptance, including the undertaking to pay additional amounts if the initial amount becomes inadequate to cover renewal fees.",
+                    "steps": [
+                        "Review the application form to verify if the applicant has provided a statement of acceptance.",
+                        "Check if the statement of acceptance includes the undertaking to pay additional amounts if the initial amount becomes inadequate to cover renewal fees.",
+                        "Verify that the statement of acceptance is signed and dated by the applicant.",
+                        "Check if the applicant has agreed to pay additional amounts as required by MSPC Rules 1969 (Rule 57(2)).",
+                        "Review the statement of acceptance to ensure it covers scenarios such as transfer or migration to other states, voluntary submission of registration certificates, temporary or permanent cancellation of registration, and cancellation of registration on account of death."
+                    ]
+                },
+                {
+                    "short_title": "Review Conditions for Cancellation of Registration",
+                    "text_span": "e) Transfer or migration to other state, Voluntary submission of Registration Certificate to council for practicing some other profession or for any other reason, Temporary or permanent cancellation of registration under section 35 of the Pharmacy Act-1948, Cancellation of registration on account of my death.",
+                    "action_item": "Verify that the applicant has agreed to the conditions for cancellation of registration, including transfer or migration to another state, voluntary submission of registration certificate, temporary or permanent cancellation under section 35 of the Pharmacy Act-1948, and cancellation on account of death.",
+                    "steps": [
+                        "Review the registration application to verify that the applicant has agreed to the conditions for cancellation of registration.",
+                        "Check if the applicant has agreed to transfer or migration to another state.",
+                        "Verify if the applicant has agreed to voluntary submission of registration certificate.",
+                        "Check if the applicant has agreed to temporary or permanent cancellation under section 35 of the Pharmacy Act-1948.",
+                        "Review if the applicant has agreed to cancellation on account of death.",
+                        "Verify that the applicant's signature is present on the statement of acceptance."
+                    ]
+                },
+                {
+                    "short_title": "Confirm Donation to Council in Case of Cancellation",
+                    "text_span": "In the evert of concusion of my registration on account of one of the folowing reasans (#) ths amot of ARFL shal be treated as my donation to the councl as per Rye 82 of MSPC Rules- 1969 ard I assure youthat neither me nor my nomince or representative will claim for any refund of same from counol.",
+                    "action_item": "Check if the applicant has agreed that in the event of cancellation of registration, the amount of ARFL shall be treated as a donation to the council as per Rule 82 of MSPC Rules-1969.",
+                    "steps": [
+                        "Review the registration application form to verify if it contains a statement of acceptance regarding the donation to the council in case of cancellation of registration.",
+                        "Check if the applicant has agreed to treat the amount of ARFL as a donation to the council as per Rule 82 of MSPC Rules-1969 in the event of cancellation of registration.",
+                        "Verify that the applicant's signature is present on the statement of acceptance.",
+                        "Confirm that the statement of acceptance is included in the registration application form or a separate document."
+                    ]
+                },
+                {
+                    "short_title": "Verify Authenticity of Uploaded Documents",
+                    "text_span": "Documents uploaced by me for ether of above procecures belorg to me and are origral, true and genune and not forged or fabricated, I indemnfy MSPC for authentcty of all documents uplcaded by me",
+                    "action_item": "Verify that the applicant has indemnified MSPC for the authenticity of all documents uploaded, ensuring they belong to the applicant and are original, true, and genuine.",
+                    "steps": [
+                        "Review the application form to verify that the applicant has signed and uploaded a statement indemnifying MSPC for the authenticity of all documents uploaded.",
+                        "Check that the statement includes the applicant's acknowledgement that the uploaded documents belong to them and are original, true, and genuine.",
+                        "Verify that the applicant has confirmed that the documents are not forged or fabricated.",
+                        "Review the uploaded documents to ensure they match the list of documents specified in the application form.",
+                        "Check that the applicant has provided a declaration stating that they indemnify MSPC for the authenticity of all documents uploaded."
+                    ]
+                },
+                {
+                    "short_title": "Check Consent for Automated Messages and Emails",
+                    "text_span": "I consent to MSPC to recerve recurring automated text messages and or emal from MSPC regarding pharmacist registration and or professional updates from MSPCs Drug informat.on certer on mobie number and or emal Id provded by me.",
+                    "action_item": "Confirm if the applicant has consented to receive recurring automated text messages and/or emails from MSPC regarding pharmacist registration and professional updates.",
+                    "steps": [
+                        "Review the registration application form to verify if the applicant has provided consent to receive recurring automated text messages and/or emails from MSPC.",
+                        "Check if the consent statement is clearly mentioned in the application form, specifically stating that the applicant consents to MSPC sending automated text messages and/or emails regarding pharmacist registration and professional updates.",
+                        "Verify that the applicant has provided their mobile number and/or email ID for receiving such communications.",
+                        "Confirm that the applicant has acknowledged and agreed to the terms and conditions, including the receipt of automated messages and emails."
+                    ]
+                },
+                {
+                    "short_title": "Verify Undertaking to Update Address and Contact Information",
+                    "text_span": "I assure you that I will inform my updated residential or professional address if there is any change in. I will ensure that I will keep MSPC informed of my up-to-date mobile number and email Id at all times.",
+                    "action_item": "Check if the applicant has undertaken to inform MSPC of any changes in residential or professional address and to keep MSPC informed of their up-to-date mobile number and email ID.",
+                    "steps": [
+                        "Review the application form to verify if the applicant has provided their current residential or professional address and mobile number and email ID.",
+                        "Check if the applicant has undertaken to inform MSPC of any changes in residential or professional address.",
+                        "Verify if the applicant has agreed to keep MSPC informed of their up-to-date mobile number and email ID.",
+                        "Confirm that the undertaking is signed and dated by the applicant."
+                    ]
+                },
+                {
+                    "short_title": "Confirm Compliance with Pharmacy Practice Regulations",
+                    "text_span": "I assure you that I will abide by provision 4 2 of Pharmacy Practice Regulation-2015 and assure to abide by same in practice and also, I will abide by the provisions of Pharmacy Act-1943, Drugs and Cosmetics Act",
+                    "action_item": "Verify that the applicant has assured compliance with the provisions of Pharmacy Practice Regulation-2015 and the Pharmacy Act-1943, Drugs and Cosmetics Act.",
+                    "steps": [
+                        "Review the applicant's declaration of compliance with the Pharmacy Practice Regulation-2015, Pharmacy Act-1943, and Drugs and Cosmetics Act.",
+                        "Verify that the applicant has signed and uploaded a statement of acceptance confirming compliance with the regulations.",
+                        "Check that the applicant has provided a declaration that they will abide by the provisions of the Pharmacy Practice Regulation-2015 and the Pharmacy Act-1943, Drugs and Cosmetics Act.",
+                        "Verify that the applicant has confirmed their understanding of the regulations and their agreement to comply with them.",
+                        "Review the applicant's undertaking to inform MSPC of any changes to their residential or professional address.",
+                        "Check that the applicant has provided an undertaking to keep MSPC informed of their up-to-date mobile number and email ID."
+                    ]
+                },
+                {
+                    "short_title": "Verify Signature and Declaration",
+                    "text_span": "I declare that I have read and understood everything mentioned above and agree with the same, and I am responsible for the accuracy of information furnished and documents uploaded. Signature of Registered Pharmacist",
+                    "action_item": "Check if the applicant has signed and declared that they have read and understood everything mentioned and agree with the same, and are responsible for the accuracy of information furnished and documents uploaded.",
+                    "steps": [
+                        "Review the application form to verify that the applicant has signed and dated the document.",
+                        "Check if the applicant has declared that they have read and understood all the information mentioned in the application form.",
+                        "Verify that the applicant has agreed to the terms and conditions mentioned in the application form.",
+                        "Check if the applicant has acknowledged their responsibility for the accuracy of the information furnished and documents uploaded.",
+                        "Review the scanned and uploaded signature of the registered pharmacist to ensure it matches the original signature."
+                    ]
+                },
+                {
+                    "short_title": "Check for Exemption from In-Person Appearance",
+                    "text_span": "l am anare though presenty l am being exempted from appearing in person aiong witn oriinal dments at MSPC oce, Registrar MSPC reserves the right to ask for hard copy of onginal documents upicad me ask for add sonal GocuTents and'or call-in person at any stage or processing of arccatin ando cary out necessary venficaton trom concerned appropriate authorities as per nature of case.",
+                    "action_item": "Verify if the applicant is aware that they are presently exempted from appearing in person along with original documents at the MSPC office, but the Registrar reserves the right to ask for hard copies or call them in person at any stage.",
+                    "steps": [
+                        "Review the application form to verify if the applicant has acknowledged the exemption from in-person appearance along with original documents at the MSPC office.",
+                        "Check if the applicant's acknowledgement includes an understanding that the Registrar reserves the right to ask for hard copies or call them in person at any stage.",
+                        "Verify that the applicant's signature is present on the acknowledgement statement.",
+                        "Confirm that the MSPC's online registration portal has a mechanism to capture and store the applicant's acknowledgement."
+                    ]
+                }
+            ]
+        }
+    ]
+}

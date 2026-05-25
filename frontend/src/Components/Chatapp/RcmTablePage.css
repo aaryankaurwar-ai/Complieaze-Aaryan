@@ -1,0 +1,320 @@
+/* RcmTablePage.css */
+
+.rcm-container {
+    width: 100%;
+    background: #fff;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  
+  .rcm-no-data {
+    padding: 40px;
+    text-align: center;
+    color: #64748b;
+    font-size: 16px;
+  }
+  
+  .rcm-title {
+    text-align: center;
+    color: #2d3a4b;
+    margin-bottom: 24px;
+    /* font-size: 24px; */
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+  }
+  
+  .rcm-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  
+  .rcm-search-input {
+    padding: 10px 14px;
+    border: 1px solid #cbd5e0;
+    border-radius: 8px;
+    font-size: 15px;
+    width: 300px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  
+  .rcm-search-input:focus {
+    border-color: #4f8cff;
+    box-shadow: 0 0 0 3px rgba(79, 140, 255, 0.1);
+  }
+  
+  .rcm-export-button {
+    padding: 10px 24px;
+    /* background: linear-gradient(90deg, #4f8cff 0%, #2355d6 100%); */
+    background: #3f9ba1;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(60, 60, 120, 0.15);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  
+  .rcm-export-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(60, 60, 120, 0.25);
+  }
+  
+  .rcm-export-button:active {
+    transform: translateY(0);
+  }
+  
+  .rcm-export-icon {
+    font-size: 18px;
+    margin-right: 8px;
+  }
+  
+  .rcm-table-wrapper {
+    overflow: auto;
+    max-height: calc(100vh - 200px);
+    border-radius: 8px;
+    position: relative;
+    border: 1px solid #e2e8f0;
+  }
+  
+  .rcm-table thead {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: white;
+  }
+  
+  .rcm-table thead tr:nth-child(1) {
+    position: sticky;
+    top: 0;
+    z-index: 13;
+  }
+  
+  .rcm-table thead tr:nth-child(2) {
+    position: sticky;
+    top: 30px; /* Adjust based on first row height */
+    z-index: 12;
+  }
+  
+  .rcm-table thead tr:nth-child(3) {
+    position: sticky;
+    top: 80px; /* Adjust based on first + second row height */
+    z-index: 11;
+  }
+  
+  /* Ensure th cells have background */
+  .rcm-table thead th {
+    background: inherit;
+    box-shadow: 0 2px 2px -1px rgba(0, 0, 0, 0.4);
+  }
+  .rcm-table {
+    border-collapse: collapse;
+    width: 100%;
+    background: #fff;
+    font-size: 14px;
+  }
+  
+  .rcm-header-row {
+    /* background: #e0eafc; */
+    background: #e6ebf0;
+  }
+  
+  .rcm-th {
+    padding: 12px 8px;
+    /* color: #2355d6; */
+    font-weight: 700;
+    font-size: 14px;
+    position: sticky;
+    top: 0;
+    /* background: #e0eafc; */
+    background: #e6ebf0;
+    z-index: 2;
+    text-align: left;
+    white-space: nowrap;
+  }
+  
+  .rcm-tr {
+    border-bottom: 1px solid #e2e8f0;
+    transition: background-color 0.2s;
+  }
+  
+  .rcm-tr-even {
+    background: #f8fafc;
+  }
+  
+  /* .rcm-tr-odd {
+    background: #e0eafc;
+  } */
+  
+  .rcm-tr:hover {
+    /* background: #d6e4ff !important; */
+    background: #def9fa !important;
+  }
+  
+  .rcm-td {
+    padding: 10px 8px;
+    border-bottom: 1px solid #e0eafc;
+    color: #2d3a4b;
+    font-size: 14px;
+    vertical-align: top;
+    line-height: 1.5;
+  }
+  
+  .rcm-highlight {
+    background: #ffe066;
+    color: #2d3a4b;
+    padding: 2px 4px;
+    border-radius: 2px;
+    font-weight: 600;
+  }
+  
+  .rcm-da-list {
+    margin: 0;
+  }
+  
+  .rcm-da-item {
+    margin-bottom: 6px;
+  }
+  
+  .rcm-steps-list {
+    margin: 0;
+    padding-left: 18px;
+  }
+  
+  .rcm-step-item {
+    margin-bottom: 6px;
+    line-height: 1.6;
+  }
+  
+  .rcm-section-row th {
+    background: #bfbfbf;
+    text-align: center;
+    font-weight: bold;
+    border: 1px solid #000;
+  }
+  .rcm-td {
+    vertical-align: top;
+  }
+  
+  .rcm-td.center {
+    text-align: center;
+  }
+  .rcm-subheader-row th {
+    background: #ffffff;
+    font-size: 10px;
+    font-style: italic;
+    text-align: left;
+    vertical-align: top;
+    white-space: normal;
+  }
+  .rcm-header-row th {
+    background: #002060;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: bold;
+    text-align: center;
+    vertical-align: middle;
+    white-space: normal;
+  }
+  .rcm-section-th {
+    background: #bfbfbf;
+    font-weight: bold;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 13px;
+    border: 1px solid #000;
+  }
+  .rcm-table {
+    border-collapse: collapse;
+    table-layout: fixed;      /* 🔥 critical */
+    width: max-content;       /* Excel-like behaviour */
+  }
+  
+  .rcm-table th,
+  .rcm-table td {
+    border: 1px solid #000;
+    padding: 6px;
+    text-align: center;
+    /* vertical-align: top; */
+  }
+  
+  
+  .rcm-header-row th {
+    background: #002060;
+    color: white;
+    font-size: 11px;
+    border: 1px solid #000;
+  }
+  
+  .rcm-subheader-row th {
+    background: #ffffff;
+    font-style: italic;
+    font-size: 10px;
+    border: 1px solid #000;
+  }
+  
+  
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .rcm-container {
+      padding: 16px;
+    }
+  
+    .rcm-toolbar {
+      flex-direction: column;
+      align-items: stretch;
+    }
+  
+    .rcm-search-input {
+      width: 100%;
+    }
+  
+    .rcm-export-button {
+      width: 100%;
+      justify-content: center;
+    }
+  
+  
+    .rcm-table-wrapper {
+      max-height: 60vh;
+    }
+  }
+  
+  /* Print styles */
+  @media print {
+    .rcm-toolbar {
+      display: none;
+    }
+  
+    .rcm-table-wrapper {
+      max-height: none;
+      overflow: visible;
+    }
+  
+    .rcm-tr:hover {
+      background: inherit !important;
+    }
+  }
+  
+  
+  .application-chat-response-disclaimer {
+    margin-top: 16px;
+    font-size: 10px;
+    color: #6b7280;
+    text-align: center;
+  }
+  .application-chat-response-disclaimer-header {
+    font-weight: 600;
+    color: #374151;
+  }

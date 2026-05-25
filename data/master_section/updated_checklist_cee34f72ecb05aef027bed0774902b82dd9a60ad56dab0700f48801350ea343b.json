@@ -1,0 +1,107 @@
+{
+    "circular_number": "welcome new",
+    "norm_number": "welcomenew",
+    "table_circular_number": "welcome new",
+    "auditor_checklist": [
+        {
+            "chapter_name": "welcome new",
+            "checklist": [
+                {
+                    "short_title": "Verify Document Approval",
+                    "text_span": "Owner Function Approval: \n\nSr. No.  \nAction  \nFunction  \nName  \n1.  \nPrepared by  \nCC Team  \nTushar Salve  \n2.   \nApproved by  \nCC  Head  \nBenny Samuel",
+                    "action_item": "Verify that the document has been approved by the designated authority, specifically checking the 'Owner Function Approval' section for the presence of a signature or approval mark from the CC Head, Benny Samuel.",
+                    "steps": [
+                        "Review the document for the 'Owner Function Approval' section.",
+                        "Verify that the 'Approved by' field in the 'Owner Function Approval' section contains the name 'Benny Samuel' as the CC Head.",
+                        "Check for the presence of a signature or approval mark from Benny Samuel in the 'Owner Function Approval' section."
+                    ]
+                },
+                {
+                    "short_title": "Check Confidentiality Measures",
+                    "text_span": "This document contains confidential information of process within ABHI. This information is intended solely for the internal use of authorized personnel and may not be disclosed, distributed, or reproduced to any third party. All recipients of this document are required to take appropriate measures to safeguard the confidentiality of the information provided.",
+                    "action_item": "Ensure that the document is handled in accordance with the confidentiality clause by verifying that it is stored securely and only accessible to authorized personnel within ABHI.",
+                    "steps": [
+                        "Review the document for the presence of a confidentiality clause.",
+                        "Verify that the document is stored in a secure location.",
+                        "Check that access to the document is restricted to authorized personnel within ABHI.",
+                        "Confirm that the document is not disclosed, distributed, or reproduced to any third party.",
+                        "Validate that all recipients of the document have taken appropriate measures to safeguard the confidentiality of the information provided."
+                    ]
+                },
+                {
+                    "short_title": "Review Introduction for Accuracy",
+                    "text_span": "I. Introduction\nHealth insurance is a crucial aspect of financial and personal well-being for several reasons. Since it facilitates the access to care, we at Welcome call highly promote healthy and stress-free life to the Customer.\n\nOur major objective is to educate the Customer on crucial aspects during their policy period with us. We highly spread awareness on health returns, waiting period, PED disclosure and health intent. We also collect contact details at proposer & member level and confirms the legitimate sales journey.\n\nWe gather information, set the right expectations and identify the measures with respect to serve hassle-free journey for the Customer.\n\nWelcome call is initiated via two methods of calling, first via Welcome BOT and second via CSE (representative)",
+                    "action_item": "Review the 'Introduction' section to ensure it accurately reflects the purpose and importance of the welcome call process in promoting healthy and stress-free lives for customers.",
+                    "steps": [
+                        "Review the 'Introduction' section to verify it accurately reflects the purpose of the welcome call process.",
+                        "Check that the 'Introduction' section mentions the importance of promoting healthy and stress-free lives for customers.",
+                        "Verify that the 'Introduction' section correctly states the objectives of the welcome call process, including educating customers on crucial aspects during their policy period.",
+                        "Review the 'Introduction' section to confirm it mentions the methods of initiating the welcome call, specifically via Welcome BOT and CSE (representative)."
+                    ]
+                },
+                {
+                    "short_title": "Verify Objective and Scope",
+                    "text_span": "II. Objective And Scope\n\nThe objective of the document is to provide a clear, detailed, and standardized description of the procedures and steps necessary to complete a specific task or operation within welcome call process.\n\nAnother objective of the document is to ensure that tasks are performed efficiently, effectively, and consistently, while also serving as a tool for training, compliance, quality assurance, and continuous.",
+                    "action_item": "Verify that the 'Objective and Scope' section clearly outlines the purpose of the document and ensures that tasks are performed efficiently, effectively, and consistently.",
+                    "steps": [
+                        "Review the 'Objective and Scope' section to verify that it clearly outlines the purpose of the document.",
+                        "Verify that the objectives mentioned in the 'Objective and Scope' section align with the overall goals of the Welcome Call process.",
+                        "Check that the 'Objective and Scope' section provides a clear description of the procedures and steps necessary to complete the Welcome Call process.",
+                        "Verify that the document mentions that tasks are performed efficiently, effectively, and consistently.",
+                        "Review the document to ensure that the 'Objective and Scope' section serves as a tool for training, compliance, quality assurance, and continuous improvement."
+                    ]
+                },
+                {
+                    "short_title": "Evaluate Process Description",
+                    "text_span": "III. Process Description",
+                    "action_item": "Evaluate the 'Process Description' section to ensure it provides a detailed and standardized description of the procedures and steps necessary for the welcome call process.",
+                    "steps": [
+                        "Review the 'Process Description' section to verify it provides a detailed description of the procedures and steps necessary for the welcome call process.",
+                        "Check if the 'Process Description' section is standardized and consistent with the objectives and scope of the welcome call process.",
+                        "Verify that the 'Process Description' section is aligned with the overall goals and objectives of the welcome call process as stated in the 'Introduction' and 'Objective and Scope' sections.",
+                        "Review the document to confirm that the 'Process Description' section is comprehensive and covers all necessary steps for the welcome call process."
+                    ]
+                },
+                {
+                    "short_title": "Assess BOT Flow",
+                    "text_span": "IV. BOT Flow",
+                    "action_item": "Assess the 'BOT Flow' section to ensure it accurately represents the process flow for welcome calls initiated via Welcome BOT and CSE.",
+                    "steps": [
+                        "Review the 'BOT Flow' section in the Standard Operating Procedure document for Welcome Call - Contact Centre.",
+                        "Verify that the 'BOT Flow' section accurately represents the process flow for welcome calls initiated via Welcome BOT.",
+                        "Check that the 'BOT Flow' section aligns with the process flow for welcome calls initiated via CSE.",
+                        "Confirm that the 'BOT Flow' section is consistent with the objectives and scope of the welcome call process as stated in the document.",
+                        "Validate that the 'BOT Flow' section is properly documented and easily understandable by relevant personnel."
+                    ]
+                },
+                {
+                    "short_title": "Check for Compliance with Confidentiality Clause",
+                    "text_span": "This document contains confidential information of process within ABHI. This information is intended solely for the internal use of authorized personnel and may not be disclosed, distributed, or reproduced to any third party. All recipients of this document are required to take appropriate measures to safeguard the confidentiality of the information provided.",
+                    "action_item": "Verify that all recipients of this document have taken appropriate measures to safeguard the confidentiality of the information provided.",
+                    "steps": [
+                        "Review the document for the presence of the confidentiality clause.",
+                        "Verify that the confidentiality clause clearly states the document contains confidential information of ABHI.",
+                        "Check that the clause restricts disclosure, distribution, or reproduction to any third party.",
+                        "Verify that the clause requires recipients to take appropriate measures to safeguard the confidentiality of the information provided.",
+                        "Review the list of recipients who have accessed the document.",
+                        "Verify that all recipients have acknowledged and agreed to the confidentiality clause.",
+                        "Check that recipients have taken appropriate measures to safeguard the confidentiality of the information provided."
+                    ]
+                },
+                {
+                    "short_title": "Verify Training and Compliance",
+                    "text_span": "Another objective of the document is to ensure that tasks are performed efficiently, effectively, and consistently, while also serving as a tool for training, compliance, quality assurance, and continuous.",
+                    "action_item": "Ensure that the document serves as a tool for training and compliance by verifying that personnel are aware of and follow the procedures outlined.",
+                    "steps": [
+                        "Review the document to verify that it serves as a tool for training and compliance.",
+                        "Check if personnel are aware of the procedures outlined in the document.",
+                        "Verify that personnel follow the procedures outlined in the document.",
+                        "Review the training records to verify that personnel have received training on the procedures outlined in the document.",
+                        "Check if the document is accessible to all personnel who need it.",
+                        "Verify that the document is updated regularly to reflect changes in procedures and regulations."
+                    ]
+                }
+            ]
+        }
+    ]
+}
